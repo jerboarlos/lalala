@@ -13,6 +13,8 @@ arlo , he they , 17
     i promise im friendly im just anxious lol, once i get talking i wont shut up
   <div align="center">
   i like rygos films, codmw, biology and stuff yay (and im binge watching spn.. i lvoe it so far)
+  <div align="center">
+  also i am chronically ill/disabled and may be kind of dry or not reply quickly if im not feeling good ok
   
 </div>  
 <br  />
