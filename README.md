@@ -14,7 +14,7 @@ arlo , he they , 17
   <div align="center">
   i like rygos films, codmw, biology and stuff yay (and im binge watching spn.. i lvoe it so far)
   <div align="center">
-  also i am chronically ill/disabled and may be kind of dry or not reply quickly if im not feeling good ok
+ im also chronically ill/disabled, so if im not feeling good i may be dry or slow to reply! please bare with me :)
   
 </div>  
 <br  />
