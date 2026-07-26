@@ -8,13 +8,11 @@
 arlo , he they , 17
 </div>
 <div align="center">
-  umm i am kind of nervous and not very good at interacting
-  <div align="center">
-    i promise im friendly im just anxious lol, once i get talking i wont shut up
-  <div align="center">
-  i like rygos films, codmw, biology and stuff yay (and im binge watching spn.. i lvoe it so far)
-  <div align="center">
- im also chronically ill/disabled, so if im not feeling good i may be dry or slow to reply! please bare with me :)
+  i am kind of nervous and struggle to interact, but once i get comfy i dont shut up lol
+<div align="center">
+  currently into rygos films, codmw, biology and im binge watching spn.. i lvoe it so far
+<div align="center">
+ chronically ill/disabled, if im not feeling good i may be slow to reply, bare with me pls :)
   
 </div>  
 <br  />
